@@ -1,0 +1,77 @@
+
+        .bottom {
+            display: flex;
+            flex-direction: row;
+            margin: 20px;
+        }
+        #top {
+            background-color: blueviolet;
+            padding: 100px;
+        }
+
+        .followt {
+            text-align: center;
+        }
+
+        .followb {
+            text-align: center;
+            color: gray;
+        }
+
+        #underbox {
+            gap: 10px;
+            display: flex;
+            flex-direction: row;
+
+        }
+
+        .minibox{
+            padding: 20px;
+        }
+
+        #like{
+            margin-left: 700px;
+            padding: 10px;
+            background-color: blueviolet;
+            color:#fff;
+            border: blueviolet;
+        }
+
+        #place {
+            background-color: rgb(248, 248, 248);
+            border-radius: 3px;
+            color: gray;
+            margin-right: 670px;
+        }
+
+        .img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50% ;
+            position: absolute;
+            left: 20px;
+            top:140px;
+            background-color: #fff;
+            padding: 5px;
+ 
+        }
+
+        #name {
+            margin-top: 40px;
+        }
+
+        .language {
+            background-color: aliceblue;
+            border: aliceblue;
+            padding: 10px;
+        }
+
+        #instaid{
+            border-radius: 3px;
+            color: gray;
+            margin-right: 670px;
+        }
+
+        #btn{
+            margin: 10px;
+        }
