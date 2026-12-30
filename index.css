@@ -29,12 +29,20 @@
             padding: 20px;
         }
 
+        #topintro{
+            display: flex;
+            flex-direction: row;
+            padding: 20px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
         #like{
-            margin-left: 700px;
-            padding: 10px;
             background-color: blueviolet;
             color:#fff;
             border: blueviolet;
+            padding: 10px;
+
         }
 
         #place {
